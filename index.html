@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveEasy - Car Rental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">🚗 DriveEasy</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#cars">Cars</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="login-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-title">PREMIUM CAR RENTAL</p>
+
+            <h1>Drive Your <span>Dream Car</span></h1>
+
+            <p>
+                Rent your favorite car easily, comfortably and affordably.
+                Choose from our wide collection of premium vehicles.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#cars" class="primary-btn">Explore Cars</a>
+                <a href="#services" class="secondary-btn">Our Services</a>
+            </div>
+        </div>
+
+        <div class="hero-car">
+            <div class="car-icon">🚘</div>
+        </div>
+    </section>
+
+    <!-- Search Box -->
+    <section class="search-section">
+        <div class="search-box">
+
+            <div class="search-item">
+                <label>📍 Location</label>
+                <input type="text" placeholder="Enter location">
+            </div>
+
+            <div class="search-item">
+                <label>📅 Pick-up Date</label>
+                <input type="date">
+            </div>
+
+            <div class="search-item">
+                <label>📅 Return Date</label>
+                <input type="date">
+            </div>
+
+            <button class="search-btn" onclick="searchCars()">
+                Search Cars
+            </button>
+
+        </div>
+    </section>
+
+    <!-- Cars Section -->
+    <section class="cars-section" id="cars">
+
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Popular Cars</h2>
+            <span>Choose the perfect car for your journey</span>
+        </div>
+
+        <div class="car-container">
+
+            <div class="car-card">
+                <div class="car-image">🚗</div>
+
+                <div class="car-info">
+                    <h3>Hyundai Creta</h3>
+                    <p>Automatic • 5 Seats • Petrol</p>
+
+                    <div class="price">
+                        <strong>₹2,500</strong>
+                        <span>/day</span>
+                    </div>
+
+                    <button onclick="bookCar('Hyundai Creta')">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image">🚙</div>
+
+                <div class="car-info">
+                    <h3>Toyota Fortuner</h3>
+                    <p>Automatic • 7 Seats • Diesel</p>
+
+                    <div class="price">
+                        <strong>₹4,500</strong>
+                        <span>/day</span>
+                    </div>
+
+                    <button onclick="bookCar('Toyota Fortuner')">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+            <div class="car-card">
+                <div class="car-image">🏎️</div>
+
+                <div class="car-info">
+                    <h3>BMW 3 Series</h3>
+                    <p>Automatic • 5 Seats • Petrol</p>
+
+                    <div class="price">
+                        <strong>₹6,000</strong>
+                        <span>/day</span>
+                    </div>
+
+                    <button onclick="bookCar('BMW 3 Series')">
+                        Book Now
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+
+        <div class="section-heading">
+            <p>WHY CHOOSE US</p>
+            <h2>Our Services</h2>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div>🚘</div>
+                <h3>Wide Range of Cars</h3>
+                <p>
+                    Choose from economy, luxury and premium cars.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div>💰</div>
+                <h3>Affordable Prices</h3>
+                <p>
+                    Get the best cars at competitive rental prices.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div>🛡️</div>
+                <h3>Safe & Reliable</h3>
+                <p>
+                    Well-maintained cars for a safe journey.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div>📞</div>
+                <h3>24/7 Support</h3>
+                <p>
+                    Our support team is available whenever you need us.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="about-content">
+            <p>ABOUT DRIVE EASY</p>
+            <h2>Your Journey, Our Responsibility</h2>
+
+            <p>
+                DriveEasy is a modern car rental platform designed to make
+                renting a car simple, convenient and affordable.
+                Find your perfect car and enjoy a smooth travel experience.
+            </p>
+
+            <a href="#cars" class="primary-btn">Rent a Car</a>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+        </div>
+
+        <div class="contact-box">
+            <p>📧 Email: support@driveeasy.com</p>
+            <p>📞 Phone: +91 98765 43210</p>
+            <p>📍 Location: Hyderabad, India</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>🚗 DriveEasy</h3>
+        <p>Premium car rental made simple.</p>
+        <p>© 2026 DriveEasy. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
